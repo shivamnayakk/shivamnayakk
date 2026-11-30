@@ -73,13 +73,24 @@ B.Tech AI & ML Student | Aspiring Full-Stack Applied AI Engineer
 
 ---
 
-## 🤝 Connect With Me
+
+<h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://github.com/shivamnayakk">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  <a href="mailto:shivamnayak296@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/shivam-nayakk/">
+  <a href="https://www.linkedin.com/in/shivam-nayakk">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/shivamx_18">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://x.com/shivmnyk">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+</p>
+
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
