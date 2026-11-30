@@ -1,102 +1,89 @@
-# Shivam Nayak
 
-**AI Engineer | Agentic Systems | LLM Applications**
+<h1 align="center">Hi, I'm Shivam Nayak 👋</h1>
 
-Building production-grade AI systems — multi-agent workflows, RAG pipelines, and reliable automation.
+<h3 align="center">
+B.Tech AI & ML Student | Aspiring Full-Stack Applied AI Engineer
+</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-nayakk)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivamnayakk)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivamnayak296@gmail.com)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Real-World+AI+Products;Full-Stack+Applied+AI+Engineering;GenAI+%7C+RAG+%7C+AI+Agents+%7C+Automation" alt="Typing SVG" />
+</p>
 
----
-
-### About
-
-I build end-to-end AI systems that combine modern Generative AI with solid software engineering practices.
-
-My focus is on systems that work in production — with proper evaluation, clean architecture, and reliable deployment — not just demos that work in notebooks.
-
-**Current Focus:**
-- Agentic systems & multi-agent orchestration
-- Production RAG pipelines with evaluation
-- Voice AI and real-time conversational systems
-- LLM applications and domain adaptation
+<p align="center">
+  <a href="https://github.com/shivamnayakk">
+    <img src="https://img.shields.io/github/followers/shivamnayakk?style=for-the-badge&logo=github&label=Followers" />
+  </a>
+  <a href="https://github.com/shivamnayakk?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-### Core Expertise
+## 👨‍💻 About Me
 
-**Agentic AI**  
-Multi-agent orchestration · Tool calling · Stateful workflows · LangGraph · MCP
-
-**RAG Engineering**  
-Hybrid retrieval · Vector databases · Evaluation pipelines · Ragas / DeepEval
-
-**Production AI**  
-FastAPI · Docker · Observability · Cost optimization · Deployment
-
-**LLM Engineering**  
-Prompt engineering · Structured outputs · LoRA / QLoRA · Fine-tuning
+- 🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning.
+- 🤖 Interested in Full-Stack Applied AI and AI Automation.
+- 🛠️ Building practical AI applications that solve real-world problems.
+- 🧠 Currently strengthening Python, Backend Engineering and GenAI.
+- 🎯 Focused on building reliable, scalable and deployable AI products.
 
 ---
 
-### Featured Projects
+## 🧰 Technologies I'm Learning & Building With
 
-#### 1. [Asha AI – Healthcare Voice Agent](https://github.com/shivamnayakk/ai-hospital-voice-agent)
-Real-time conversational voice agent for clinical triage and hospital workflow automation.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,fastapi,postgres,redis,docker,git,github,linux" />
+</p>
 
-- **Architecture:** Streaming voice pipeline (STT → Reasoning Layer → TTS) with async backend
-- **Highlights:** Low-latency design, stateful multi-turn conversations, reliable intent routing
-- **Stack:** FastAPI · LangGraph · STT/TTS · Async streaming
-
-#### 2. [AI Workforce Automation Platform](https://github.com/shivamnayakk/AI-Workforce-Automation-Platform-)
-Multi-agent platform that automates business workflows using specialized AI agents.
-
-- **Architecture:** Supervisor agent coordinating specialist agents (research, outreach, support, scheduling)
-- **Highlights:** Controllable multi-agent design, structured tool calling, persistent state management
-- **Stack:** LangGraph · Multi-agent systems · Tool calling · FastAPI
-
-#### 3. [Enterprise RAG System](https://github.com/shivamnayakk/syllaiq)
-Document intelligence system with hybrid retrieval and evaluation pipeline.
-
-- **Architecture:** Ingestion → Hybrid Search → Re-ranking → Controlled Generation → Evaluation
-- **Highlights:** Evaluation-driven design, hybrid retrieval, measurable quality metrics
-- **Stack:** Python · Vector DB · Hybrid Search · Ragas / DeepEval
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative_AI-LLMs-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-AI_Search-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-LangGraph-green?style=for-the-badge" />
+</p>
 
 ---
 
-### Technical Stack
+## 🚀 My Featured AI Products
 
-**Languages:** Python · SQL · JavaScript  
+| Product | Description |
+|---|---|
+| **Auralis** | AI-powered customer support and knowledge assistant |
+| **Flowzen** | Full-stack AI sales and automation CRM |
+| **Ragwise** | RAG evaluation and LLM observability platform |
+| **Inspectra** | Computer vision-based quality inspection |
+| **Orkestr** | Agentic AI workflow and dispatch system |
+| **Vaani** | Real-time AI voice agent platform |
 
-**Backend:** FastAPI · PostgreSQL · Redis · Docker  
-
-**AI / Agentic:** LangGraph · LangChain · MCP · Tool Calling · Multi-agent Systems  
-
-**RAG & Evaluation:** Vector Databases · Hybrid Search · Ragas · DeepEval · LangSmith  
-
-**MLOps:** MLflow · DVC · CI/CD · AWS basics  
-
----
-
-### Engineering Approach
-
-> I build systems, not demos.
-
-- Reliability over prototypes  
-- Evaluation before deployment  
-- Clean and modular architecture  
-- Observability and cost awareness  
-- Production deployment mindset  
+> These projects are being developed as part of my Applied AI Engineering portfolio.
 
 ---
 
-### Connect
+## 📊 GitHub Statistics
 
-- LinkedIn: [linkedin.com/in/shivam-nayakk](https://www.linkedin.com/in/shivam-nayakk)  
-- GitHub: [github.com/shivamnayakk](https://github.com/shivamnayakk)  
-- Email: shivamnayak296@gmail.com  
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shivamnayakk&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamnayakk&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shivamnayakk&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-**Building reliable AI systems that can be deployed, evaluated, and maintained.**
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/shivamnayakk">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/shivam-nayakk/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Learning by building. Improving by shipping.</i>
+</p>
