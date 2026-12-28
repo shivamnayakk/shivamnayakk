@@ -1,160 +1,74 @@
+<div align="center">
 
-<h1 align="center">Hi, I'm Shivam Nayak 👋</h1>
+# Shivam Nayak
 
-<h3 align="center">
-  Full-Stack Applied AI Engineer | GenAI | AI Automation
-</h3>
+### **Applied AI Engineer · Agentic Systems · Python Backend**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Real-World+AI+Products;Exploring+Full-Stack+Applied+AI;Generative+AI+%7C+RAG+%7C+AI+Agents;Turning+Ideas+Into+Working+Products" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/shivamnayakk">
-    <img src="https://img.shields.io/github/followers/shivamnayakk?style=for-the-badge&logo=github&label=Followers" />
-  </a>
-  <a href="https://github.com/shivamnayakk?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=shivamnayakk&style=for-the-badge&color=blue" alt="Profile Views" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm Shivam Nayak, a B.Tech student specializing in Artificial Intelligence and Machine Learning.
-
-I'm working towards becoming a Full-Stack Applied AI Engineer, with a focus on building intelligent applications and practical automation systems.
-
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning.
-- 🤖 Interested in Generative AI, LLMs and Agentic AI.
-- 💻 Learning Full-Stack Development and Python Backend Engineering.
-- 🔍 Exploring RAG, AI agents and LLM applications.
-- ⚙️ Building AI-powered business automation workflows.
-- 🚀 Focused on solving real-world problems through software.
-
----
-
-## 🧠 Areas of Focus
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Applied_AI-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Generative_AI-6C3483?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Full_Stack_Development-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Automation-EA4B71?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agentic_AI-059669?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLMOps-475569?style=for-the-badge" />
-</p>
-
----
-
-## 🛠️ Technology Stack
-
-### Programming & Frontend
+*Architecting production-ready AI agents, low-latency FastAPI backends, and end-to-end RAG pipelines.*
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind" />
-</p>
-
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis" />
-</p>
-
-### AI, ML & Automation
-
-<p>
-  <img src="https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangGraph-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge" />
-</p>
-
-### Tools & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode" />
-</p>
-
-<p align="center">
-  <i>Currently learning and building with these technologies.</i>
-</p>
-
----
-
-## 🚀 My AI Product Portfolio
-
-I'm developing six practical AI products focused on solving real-world business and engineering problems.
-
-| Product | Description |
-|:---|:---|
-| **SAHAY / Auralis** | AI Customer Support & Knowledge Assistant |
-| **SETU / Flowzen** | Full-Stack AI Sales & Automation CRM |
-| **DRISHTI / Ragwise** | RAG Evaluation & LLMOps Platform |
-| **NETRA / Inspectra** | AI-Based Visual Quality Inspection |
-| **SUTRA / Orkestr** | Agentic AI Workflow & Dispatch System |
-| **VAANI** | Real-Time AI Voice Agent Platform |
-
-<p align="center">
-  <b>6 Products. Real Problems. Practical Engineering.</b>
-</p>
-
-<p align="center">
-  <i>Projects are currently in the planning and development stages.</i>
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shivamnayakk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamnayakk&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shivamnayakk&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🎯 Current Mission
-
-- Strengthening Python and Software Engineering fundamentals.
-- Building Full-Stack Applied AI applications.
-- Learning GenAI, RAG and AI Automation.
-- Developing production-oriented portfolio projects.
-- Preparing for Applied AI Engineering opportunities.
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
   <a href="mailto:shivamnayak296@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-shivamnayak296%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/shivam-nayakk">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/shivmnyk">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/shivamx_18">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </p>
+
+<p>
+  <a href="https://github.com/shivamnayakk">
+    <img src="https://img.shields.io/github/followers/shivamnayakk?style=flat-square&logo=github&label=Followers&color=181717" alt="Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to-Applied_AI_&_GenAI_Roles-059669?style=flat-square" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Location-India_(Remote_/_Bangalore)-2563EB?style=flat-square" alt="Location" />
+</p>
+
+</div>
 
 ---
 
-<p align="center">
-  <b>Learning by Building. Improving by Shipping.</b>
-</p>
+## ⚡ Engineering Snapshot
 
-<p align="center">
-  <i>Building intelligent solutions, one project at a time.</i>
-</p>
+I am a final-year **B.Tech (AI & ML)** engineer focused on taking LLMs and ML models out of Jupyter notebooks and into reliable, containerized backend systems. 
 
+- **Core Focus:** Multi-agent orchestration (**LangGraph**), Hybrid & Corrective **RAG**, Voice AI workflows, and LLM fine-tuning (**QLoRA/PEFT**).
+- **Backend Standards:** Async Python, RESTful **FastAPI** services, Pydantic validation, structured logging, custom exception hierarchies, and `pytest` suites.
+- **Availability:** Actively targeting **Applied AI / GenAI Engineer** roles at high-growth startups (Remote US / Bangalore).
+
+---
+
+## 🚀 Featured Systems
+
+| System | Core Architecture & Highlights | Stack |
+| :--- | :--- | :--- |
+| **[SwasthDesk AI](https://github.com/shivamnayakk/SwasthDesk-AI)**<br><sub>AI Hospital Receptionist</sub> | Voice-first agentic assistant automating patient lead qualification, appointment booking, and smart human-escalation using Hybrid RAG. | `LangGraph` `Voice AI` `Qdrant` `FastAPI` |
+| **[Vervue](https://github.com/shivamnayakk/vervue)**<br><sub>AI Interview Platform</sub> | Full-stack interview prep platform featuring multi-agent orchestration, semantic resume parsing, and grounded RAG feedback loops. | `FastAPI` `Python` `RAG` `PostgreSQL` |
+| **[ModelForge](https://github.com/shivamnayakk/model-forge)**<br><sub>Retail Forecasting Pipeline</sub> | End-to-end ML pipeline featuring automated data validation, feature engineering, MLflow experiment tracking, and containerized serving. | `Python` `MLflow` `Docker` `XGBoost` |
+| **[Llama-3 Fine-Tuning](https://github.com/shivamnayakk/Llama3-Domain-Specific-FineTuning)**<br><sub>Domain-Specific LLM</sub> | Modular parameter-efficient fine-tuning pipeline utilizing 4-bit quantization, QLoRA, and structured inference/evaluation workflows. | `PyTorch` `QLoRA` `PEFT` `HuggingFace` |
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **AI & Agents** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-16A34A?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![RAG](https://img.shields.io/badge/Hybrid_RAG-059669?style=flat-square) ![PEFT](https://img.shields.io/badge/QLoRA_/_PEFT-8A2BE2?style=flat-square) |
+| **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) |
+| **Infra & Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
+
+---
+
+## 🧩 Fundamentals & Problem Solving
+
+- **Algorithms & Data Structures:** Consistent problem-solving focused on core interview patterns (Arrays, Hashing, Two Pointers, Graphs) — **[View NeetCode Repository →](https://github.com/shivamnayakk/neetcode-submissions)**
+- **Currently Engineering:** High-concurrency `asyncio` tool-calling architectures for multi-agent workflows and systematic LLM evaluation pipelines.
+
+---
+
+<div align="center">
+  <sub><b>Build in public. Ship to production. Measure everything.</b></sub>
+</div>
